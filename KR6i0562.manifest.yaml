@@ -1,0 +1,85 @@
+canonical_identifier: bkk:krp/KR6i0562/v1
+canonical_location: https://kanripo.org/bkk/KR6i0562/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 御註圓覺經
+  identifiers:
+    alt_id:
+    - X10n0251
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X10/X10n0251.xml
+    old_id: X10n0251
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0562_000.yaml, hash: 'sha256:9ab7828406a9920d7f5359f0fe4472bb49cf6b25becf42b077abad368dd9ca48'}
+  - {seq: 1, filename: KR6i0562_001.yaml, hash: 'sha256:2f2c39e9421069bb00c8b6128e80736a51144b7614717e0605d1c23c08468b6e'}
+  - {seq: 2, filename: KR6i0562_002.yaml, hash: 'sha256:6e163907053ae280cb094d2c957dd9c80da0a40c39ec6650828e487ef935c58e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0562_000.markers.yaml, hash: 'sha256:dc2afe6eda8aa1e9acf5b0d21dc2542f4e13ad2bdf98b0ed09680be9968cdd6a'}
+  - {seq: 1, role: markers, filename: assets/KR6i0562_001.markers.yaml, hash: 'sha256:03543deee5e163d52b7fd715227517d08539e6d0041124687bb089b2171fe4dc'}
+  - {seq: 2, role: markers, filename: assets/KR6i0562_002.markers.yaml, hash: 'sha256:d29f44b60a96c8c41a67cb6b26a4bf916eb156a9a809c85f0f20d0b99b71d17c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6i0562_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 251-A
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6i0562_X_000-mulu-2
+    span:
+    - front
+    - 668
+    - 668
+  label: 御註圓覺經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0562_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 13124
+  label: 御註大方廣圓覺修多羅了義經上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0562_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 12865
+  label: 御註大方廣圓覺修多羅了義經下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0562_X_002-mulu-1
+    span:
+    - body
+    - 12776
+    - 12776
+  label: No. 251-B
+  type: mulu
+  level: 1
+hash: sha256:d104bd7d34ceb88a04737a3ffd57d64bb953d940846fdbadb71248e9168dfefc
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
