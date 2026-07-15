@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0562/v1
 canonical_location: https://kanripo.org/bkk/KR6i0562/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 御註圓覺經
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6i0562_000.yaml, hash: 'sha256:1881ca3f407f77817d764cfaca15c69bb8fbc1472a8715beb881f4b58b83ffff'}
-  - {seq: 1, filename: KR6i0562_001.yaml, hash: 'sha256:17546c6dca2d6757d18d605ea122795697dffe1cf42c3c348a6c99d0b7524a50'}
-  - {seq: 2, filename: KR6i0562_002.yaml, hash: 'sha256:c83d620e22ae2f9ca9eedc89e14c61344c8598c2e12f6d73b901dc6c240f290a'}
+  - {seq: 0, filename: KR6i0562_000.yaml, hash: 'sha256:fb724e6f8f78bd8df6c313ab17089759498e9ee8a6e3f2b5494c2b2dd3527060'}
+  - {seq: 1, filename: KR6i0562_001.yaml, hash: 'sha256:bdac3262e5ce3c9bd8979e152dc93e89dfff04cb170c4f542d7873dd6543145b'}
+  - {seq: 2, filename: KR6i0562_002.yaml, hash: 'sha256:dbc1f43acbe34526518587c025805d892f02878d13b68e496ac2fe0aa845dc49'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0562_000.markers.yaml, hash: 'sha256:d98eb7313f5b77327f14c4e4f7c553160697b80bde9a37c237162d5a95f300ee'}
-  - {seq: 1, role: markers, filename: assets/KR6i0562_001.markers.yaml, hash: 'sha256:e340e65e6f22ab95ed26495f1f47256947834443906c746b0a6d0fd11deed73a'}
-  - {seq: 2, role: markers, filename: assets/KR6i0562_002.markers.yaml, hash: 'sha256:0988c1a3195bb436f9063e474d17c5714f9e99083710a284835424c622eed625'}
+  - {seq: 0, role: markers, filename: assets/KR6i0562_000.markers.yaml, hash: 'sha256:b1174f8a0a56be2dfd17864ca6cb2699c1bf10222487ef3f20b13adea4b90331'}
+  - {seq: 1, role: markers, filename: assets/KR6i0562_001.markers.yaml, hash: 'sha256:4f2e786960d47eb7219f55d3152e964e7bb92886f12a31f0e59aba49158350ba'}
+  - {seq: 2, role: markers, filename: assets/KR6i0562_002.markers.yaml, hash: 'sha256:1588343dc88b2f084c2889e9ddfc5ba7be4d568d36dedaaa465d9bd689c7ffa4'}
 table_of_contents:
 - ref:
     seq: 0
@@ -79,4 +79,7 @@ table_of_contents:
   label: No. 251-B
   type: mulu
   level: 1
-hash: sha256:b3c0d120802f5e6ab21e29a8a24ad9979282e494ed156697cd437230da0bf186
+hash: sha256:9283e8b3836d77d25cfddc6eedac928c7faa57601c6282afbd5aee5770dd6446
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
