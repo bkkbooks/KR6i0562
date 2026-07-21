@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6i0562_000-X.yaml, hash: 'sha256:1881ca3f407f77817d764cfaca15c69bb8fbc1472a8715beb881f4b58b83ffff'}
+  - {seq: 0, filename: KR6i0562_000-X.yaml, hash: 'sha256:ab1ae6efca0f96a8de94af5cd6ee01c83b02ec5b50c32a9e99cbdf542aadbec4'}
   - {seq: 1, filename: KR6i0562_001-X.yaml, hash: 'sha256:17546c6dca2d6757d18d605ea122795697dffe1cf42c3c348a6c99d0b7524a50'}
   - {seq: 2, filename: KR6i0562_002-X.yaml, hash: 'sha256:c83d620e22ae2f9ca9eedc89e14c61344c8598c2e12f6d73b901dc6c240f290a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0562_000-X.markers.yaml, hash: 'sha256:f00825c02eb33c2bc6d58ba5eabc0851988592751512ca59a77bd85ede30f75d'}
+  - {seq: 0, role: markers, filename: assets/KR6i0562_000-X.markers.yaml, hash: 'sha256:90a47da133afe1edd20ddb0569c9266636873313c032667087fd265532d53a19'}
   - {seq: 1, role: markers, filename: assets/KR6i0562_001-X.markers.yaml, hash: 'sha256:639b69bda76ee35f6cbc082f90314dddd62eb748005e82d158c7e49e105362ea'}
   - {seq: 2, role: markers, filename: assets/KR6i0562_002-X.markers.yaml, hash: 'sha256:73f0439e467cf93e11d27c65b94abe9722c233033bba70483306edb66b37bfe9'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6i0562_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 251-A
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6i0562_X_000-mulu-2
     span:
-    - front
+    - body
     - 668
     - 668
   label: 御註圓覺經
@@ -77,4 +77,4 @@ table_of_contents:
   label: No. 251-B
   type: mulu
   level: 1
-hash: sha256:f5c011169c8edc19ad66be272d6157d732b49dfa445f9acc23a51af66d28efff
+hash: sha256:8302cc0a700ab788ee30054e7fdee0a5cf3cbc5c3766ab5e6cfaa6ff8972b71f
